@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+</head>
+<body>
+    <h1>Cadastre se na JMart</h1>
+    <form action="/cadastro.html" method="post">
+        <label for="nome completo">Nome:</label>
+        <input type="text" required name="nome completo">
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" required name="email">
+        <br><br>
+        <label for="senha">Senha:</label>
+        <input type="password" required name="senha">
+        <br><br>
+        <label for="número de telefone">Número de telefone:</label>
+        <input type="number" required name="número de telefone">
+        <br><br>
+        <label for="data de nascimento">Data de nascimento:</label>
+        <input type="date" required name="data de nascimento">
+        <br><br>
+        <label>Cidade:</label>
+        <select name="cidade" id="">
+           <option value="1">São Roque do Canaã</option>
+           <option value="2">Colatina</option>
+           <option value="3">Guarapari</option>
+           <option value="4">Linhares</option>
+           <option value="5">Santa Teresa</option>
+           <option value="6">Vitória</option>
+           <option value="7">Vila Velha</option>
+           <option value="8">Cariacica</option>
+           <option value="9">Serra</option>
+           <option value="10">Viana</option>
+        </select>
+        <br><br>
+        <label>Sexo:</label>
+        <input type="radio" name="sexo" value="M">Masculino
+        <input type="radio" name="sexo" value="F">Feminino
+        <br><br>
+        <label>Interesses:</label>
+        <br>
+        <input type="checkbox" name="Interesses" value="Produtos de beleza"> Produtos de Beleza
+        <input type="checkbox" name="Interesses" value="Tecnologia"> Tecnologia
+        <input type="checkbox" name="Interesses" value="Moda"> Moda
+        <br>
+        <input type="checkbox" name="Interesses" value="Brinquedos"> Brinquedos
+        <input type="checkbox" name="Interesses" value="Acessórios Automotivos"> Acessórios Automotivos
+        <br><br>
+        <label>Comentários(Opcional):</label>
+        <br>
+        <textarea name="mensagem" id="" cols="30" rows="10"></textarea>
+        <br><br>
+        
+        <input type="submit" name="enviar" value="Enviar">
+    </form>
+</body>
+</html>
